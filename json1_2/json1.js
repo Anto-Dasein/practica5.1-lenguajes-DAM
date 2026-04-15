@@ -10,8 +10,8 @@ fetch('miCliente.json')
         }
         document.getElementById("calle").value = cliente.direccion.calle;
 
-        for (let i = 0; i < cliente.aficionados.length; i++) {
-            if ( i == clientes.aficionados.length - 1)  {
+        for (let i = 0; i < cliente.aficiones.length; i++) {
+            if ( i == cliente.aficiones.length - 1)  {
 
             } else {
             document.getElementById("aficiones").value += cliente.aficiones[i]+ ","
