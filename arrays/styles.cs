@@ -1,0 +1,7 @@
+#display {
+    border {
+        2px solid black
+        border-radius: 10px;
+        
+    }
+}

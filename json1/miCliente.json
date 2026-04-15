@@ -1,0 +1,16 @@
+{
+    "nombre": "Pepe",
+    "apellidos": "López Aguirre",
+    "edad": 56,
+    "suscrito": true,
+    "aficiones": [
+        "Leer",
+        "nadar",
+        "paddle"
+    ],
+    "direccion": {
+        "calle": "Norte",
+        "numero": "23",
+        "poblacion": "Alcázar de San Juan"
+    }
+}
